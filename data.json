@@ -6,19 +6,19 @@
         {
           "id": 1,
           "title": "Sony DSCHX8 High Zoom Point & Shoot Camera ",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007561/Image_6_kenyki.png"
         },
         {
           "id": 2,
           "title": "JBL FLIP 4 - Waterproof Portable Bluetooth Speaker...",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007560/Image_11_hphpbj.png"
         },
         {
           "id": 3,
           "title": " Samsung Electronics Samsung Galaxy S21 5G",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007560/Image_4_s4ol41.png"
         }
       ]
@@ -29,19 +29,19 @@
         {
           "id": 4,
           "title": "Samsung Electronics Samsung Galaxy S21 5G",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007560/Image_5_h479sa.png"
         },
         {
           "id": 5,
           "title": "Simple Mobile 5G LTE Galaxy 12 Mini 512GB Gaming Phone",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007560/Image_10_dkyaja.png"
         },
         {
           "id": 6,
           "title": "4K UHD LED Smart TV with Chromecast Built-in",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007560/Image_3_j3zi7c.png"
         }
       ]
@@ -52,21 +52,21 @@
         {
           "id": 7,
           "title": " Wyze Cam Pan v2 1080p Pan/Tilt/Zoom Wi-Fi Indoor Smart...",
-          "price": "$1,500",
+          "price": 1500,
            "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007559/Image_9_nenlvo.png"
           
         },
         {
           "id": 8,
           "title": "Sony DSCHX8 High Zoom Point & Shoot Camera",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007560/Image_2_ra1cwc.png"
          
         },
         {
           "id": 9,
           "title": "Dell Optiplex 7000x7480 All-in-One Computer Monitor",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007559/Image_1_xxwkep.png"
           
         }
@@ -78,21 +78,21 @@
         {
           "id": 10,
           "title": "TOZO T6 True Wireless Earbuds Bluetooth Headphone...",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007559/Image_7_dm1mj8.png"
           
         },
         {
           "id": 11,
           "title": "JBL FLIP 4 - Waterproof Portable Bluetooth Speaker...",
-          "price": "$1,500",
+          "price": 1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007559/Image_8_dtbcxv.png"
           
         },
         {
           "id": 12,
           "title": "Wyze Cam Pan v2 1080p Pan/Tilt/Zoom Wi-Fi Indoor Smart...",
-          "price": "$1,500",
+          "price":1500,
           "image": "https://res.cloudinary.com/dgpf0kufs/image/upload/v1778007559/Image_12_v7fnoy.png"
           
         }

@@ -1,114 +1,178 @@
 const showCont = document.getElementById("showcase-container");
 const newsCont = document.getElementById("newsCont");
+const productsGrid = document.getElementById("productsGrid");
+
+let allProducts = [];
+let basket = JSON.parse(localStorage.getItem("basket")) || [];
 
 fetch("./data.json")
-  .then(response => response.json())
-  .then(data => {
-
-    renderShowcase(data.productsData);
-
-    renderNews(data.newsData);
-
+  .then((res) => res.json())
+  .then((data) => {
+    if (showCont) {
+      renderShowcase(data.productsData);
+    }
+    //news
+    if (newsCont) {
+      renderNews(data.newsData);
+    }
+    // products
+    if (productsGrid) {
+      allProducts = data.productsData.flatMap((cat) => cat.items);
+      renderProducts(allProducts);
+    }
+    function updateResultsCount(count) {
+      const resultText = document.getElementById("resultsText");
+      resultText.innerText = `Showing ${count} Results`;
+    }
+    updateCartBadge();
   });
-
-// Products
 function renderShowcase(productsData) {
+  let content = "";
 
-    let content = '';
+  productsData.forEach((column) => {
+    let items = "";
 
-    productsData.forEach(column => {
+    column.items.forEach((product) => {
+      items += `
+        <div class="showcase-item">
+          <img src="${product.image}" class="showcase-img" alt="product">
 
-        let items = '';
-
-        column.items.forEach(product => {
-
-            items += `
-                <div class="showcase-item">
-
-                    <img 
-                        src="${product.image}" 
-                        alt="product" 
-                        class="showcase-img"
-                    >
-
-                    <div class="showcase-info">
-
-                        <h4>${product.title}</h4>
-
-                        <div class="showcase-price">
-                            ${product.price}
-                        </div>
-
-                    </div>
-
-                </div>
-            `;
-        });
-
-        content += `
-            <div class="showcase-column">
-
-                <h3>${column.title}</h3>
-
-                ${items}
-
-            </div>
-        `;
+          <div class="showcase-info">
+            <h4>${product.title}</h4>
+            <div class="showcase-price">${product.price}</div>
+          </div>
+        </div>
+      `;
     });
 
-    showCont.innerHTML = content;
+    content += `
+      <div class="showcase-column">
+        <h3>${column.title}</h3>
+        ${items}
+      </div>
+    `;
+  });
+
+  showCont.innerHTML = content;
 }
-// News
+
+//news
 function renderNews(newsData) {
+  newsCont.innerHTML = newsData
+    .map(
+      (news) => `
+    <div class="news-card">
 
-    newsCont.innerHTML = newsData.map(news => `
+      <img src="${news.img}" alt="${news.title}">
 
-        <div class="news-card">
+      <div class="news-content">
+        <h4>${news.title}</h4>
+        <p>${news.text}</p>
+      </div>
 
-            <img src="${news.img}" alt="${news.title}">
+    </div>
+  `,
+    )
+    .join("");
+}
 
-            <div class="news-content">
+//products
+function renderProducts(products) {
+  productsGrid.innerHTML = products
+    .map(
+      (product) => `
+    <div class="product-card">
 
-                <div class="news-meta">
+      <div class="product-badge">NEW</div>
 
-                    <img 
-                        src="./assets/icons/userCircle.png" 
-                        alt="${news.author}"
-                    >
+      <div class="product-img-wrap">
+        <img src="${product.image}" alt="${product.title}">
+      </div>
 
-                    <span>${news.author}</span>
+      <div class="product-info">
 
-                    <img 
-                        src="./assets/icons/CalendarBlank.png" 
-                        alt="Date"
-                    >
+        <div class="product-rating">
+          <div class="stars">★★★★★</div>
+          <span>(121)</span>
+        </div>
 
-                    <span>${news.date}</span>
+        <h4>${product.title}</h4>
 
-                    <img 
-                        src="./assets/icons/ChatCircleDots.png" 
-                        alt="Views"
-                    >
+        <div class="product-price-row">
 
-                    <span>${news.views}</span>
+          <span class="product-price">${product.price}</span>
 
-                </div>
-
-                <h4>${news.title}</h4>
-
-                <p>${news.text}</p>
-
-                <a href="#" class="read-more">
-
-                    READ MORE 
-
-                    <i class="fas fa-arrow-right"></i>
-
-                </a>
-
-            </div>
+          <button class="add-cart-btn" onclick="addToBasket(${product.id})">
+            🛒
+          </button>
 
         </div>
 
-    `).join('');
+      </div>
+
+    </div>
+  `,
+    )
+    .join("");
 }
+const pageButtons = document.querySelectorAll(".page-btn");
+
+pageButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    pageButtons.forEach((btn) => {
+      btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+  });
+});
+//add
+function addToBasket(id) {
+  const product = allProducts.find((p) => p.id === id);
+
+  if (!product) return;
+
+  let basket = JSON.parse(localStorage.getItem("basket")) || [];
+
+  const exists = basket.find((item) => item.id === id);
+
+  if (exists) {
+    exists.count += 1;
+  } else {
+    basket.push({
+      ...product,
+      count: 1,
+    });
+  }
+
+  localStorage.setItem("basket", JSON.stringify(basket));
+
+  updateCartBadge();
+}
+
+//badge
+function updateCartBadge() {
+  const cartCounter = document.querySelector("#cart-count");
+
+  const basket = JSON.parse(localStorage.getItem("basket")) || [];
+
+  const total = basket.reduce((sum, item) => sum + item.count, 0);
+
+  if (!cartCounter) return;
+
+  cartCounter.innerText = total;
+
+  // hide if empty
+  cartCounter.style.display = total > 0 ? "flex" : "none";
+}
+document.addEventListener("click", (e) => {
+  if (e.target.classList.contains("page-btn")) {
+    const buttons = document.querySelectorAll(".page-btn");
+
+    buttons.forEach((btn) => {
+      btn.classList.remove("active");
+    });
+
+    e.target.classList.add("active");
+  }
+});

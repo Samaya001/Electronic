@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style2.css">
+    <title>Document</title>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="header-bar">
+            <span>Welcome to Clicon online eCommerce store.</span>
+
+            <div class="header-bar-right">
+
+                <div class="social-icons">
+                    <span>Follow us:</span>
+                    <a href="#"><img src="./assets/icons/Twitter.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/Facebook.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/Pinterest.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/Reddit.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/YouTube.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/Instagram.png" alt=""></a>
+                </div>
+
+                <div class="settings">
+                    <span>Eng <i class="fas fa-chevron-down"></i></span>
+                    <span>USD <i class="fas fa-chevron-down"></i></span>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="main-header">
+
+            <div class="logo">
+                <img src="./assets/icons/Icon.png" alt="">
+                <h1>CLICON</h1>
+            </div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search for anything...">
+                <i class="fas fa-search"></i>
+            </div>
+
+            <div class="user-actions">
+
+                <div class="basket">
+                    <a href="basket.html" target="_blank">
+                        <img src="./assets/icons/ShoppingCartSimple.svg" alt="">
+                    </a>
+                    <span id="cart-count">0</span>
+                </div>
+
+                <img src="./assets/icons/Heart.png" alt="">
+                <img src="./assets/icons/User.png" alt="">
+
+            </div>
+
+        </div>
+
+        <nav class="nav-bar">
+
+            <div class="nav-left">
+
+                <button class="category-btn">
+                    All Category <i class="fas fa-chevron-down"></i>
+                </button>
+
+                <div class="nav-links">
+                    <span><img src="./assets/icons/MapPinLine.png" alt="">Track Order</span>
+                    <span><img src="./assets/icons/ArrowsCounterClockwise.png" alt="">Compare</span>
+                    <span><img src="./assets/icons/Headphones.png" alt="">Customer Support</span>
+                    <span><img src="./assets/icons/Info.png" alt="">Need Help</span>
+                </div>
+
+            </div>
+
+            <div class="phone-number">
+                <i class="fas fa-phone-alt"></i>
+                <span>+1-202-555-0104</span>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> &nbsp;›&nbsp;
+        <span>Shop Product Listing</span>
+    </div>
+
+
+    <section class="products-section">
+        <div id="resultsText"></div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+        <div class="pagination" id="pagination">
+
+        </div>
+    </section>
+
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>

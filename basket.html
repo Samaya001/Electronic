@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Page</title>
+
+    <link rel="stylesheet" href="basket.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <header>
+
+
+        <div class="header-bar">
+            <span>Welcome to Clicon online eCommerce store.</span>
+
+            <div class="header-bar-right">
+
+                <div class="social-icons">
+                    <span>Follow us:</span>
+                    <a href="#"><img src="./assets/icons/Twitter.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/Facebook.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/Pinterest.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/Reddit.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/YouTube.png" alt=""></a>
+                    <a href="#"><img src="./assets/icons/Instagram.png" alt=""></a>
+                </div>
+
+                <div class="settings">
+                    <span>Eng <i class="fas fa-chevron-down"></i></span>
+                    <span>USD <i class="fas fa-chevron-down"></i></span>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="main-header">
+
+            <div class="logo">
+                <img src="./assets/icons/Icon.png" alt="">
+                <h1>CLICON</h1>
+            </div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search for anything...">
+                <i class="fas fa-search"></i>
+            </div>
+
+            <div class="user-actions">
+
+                <div class="basket">
+                    <a href="basket.html" target="_blank">
+                        <img src="./assets/icons/ShoppingCartSimple.svg" alt="">
+                    </a>
+                    <span id="cart-count">0</span>
+                </div>
+
+                <img src="./assets/icons/Heart.png" alt="">
+                <img src="./assets/icons/User.png" alt="">
+
+            </div>
+
+        </div>
+
+
+        <nav class="nav-bar">
+
+            <div class="nav-left">
+
+                <button class="category-btn">
+                    All Category <i class="fas fa-chevron-down"></i>
+                </button>
+
+                <div class="nav-links">
+                    <span><img src="./assets/icons/MapPinLine.png" alt="">Track Order</span>
+                    <span><img src="./assets/icons/ArrowsCounterClockwise.png" alt="">Compare</span>
+                    <span><img src="./assets/icons/Headphones.png" alt="">Customer Support</span>
+                    <span><img src="./assets/icons/Info.png" alt="">Need Help</span>
+                </div>
+
+            </div>
+
+            <div class="phone-number">
+                <i class="fas fa-phone-alt"></i>
+                <span>+1-202-554-0104</span>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> &nbsp;›&nbsp;
+        <span>Shop Product Listing</span>
+    </div>
+
+
+    <main class="cart-layout">
+
+
+        <section class="shopping-area">
+
+            <div class="cart-headline">
+                <h2>Your Shopping Cart</h2>
+            </div>
+
+            <table class="basket-table">
+
+                <thead>
+                    <tr>
+                        <th>PRODUCT</th>
+                        <th>PRICE</th>
+                        <th>QUANTITY</th>
+                        <th>TOTAL</th>
+                    </tr>
+                </thead>
+
+                <tbody id="basket-items">
+
+                </tbody>
+
+            </table>
+
+            <div class="bottom-cart-actions">
+
+                <button class="outline-back-btn">
+                    ← Continue Shopping
+                </button>
+
+                <button class="solid-update-btn">
+                    Refresh Cart
+                </button>
+
+            </div>
+
+        </section>
+
+        <aside class="checkout-sidebar">
+
+            <div class="price-summary-box">
+
+                <h3>Cart Summary</h3>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="subtotal">$0</span>
+                </div>
+
+                <div class="summary-line">
+                    <span>Shipping</span>
+                    <span>Free</span>
+                </div>
+
+                <div class="summary-line">
+                    <span>Tax</span>
+                    <span>$0</span>
+                </div>
+
+                <hr>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="total">$0</span>
+                </div>
+
+                <button class="checkout-main-btn">
+                    Checkout →
+                </button>
+
+            </div>
+
+            <div class="coupon-box">
+
+                <h3>Coupon</h3>
+
+                <input type="text" placeholder="Enter coupon code">
+
+                <button class="coupon-apply-btn">
+                    Apply
+                </button>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div class="footer-col">
+                <div class="logo">
+                    <img src="./assets/icons/orange.png" alt="">
+                    <h2>CLICON</h2>
+                </div>
+
+                <p class="label">Customer Supports:</p>
+                <p class="phone">(629) 555-0129</p>
+
+                <p class="address">
+                    4517 Washington Ave.<br>
+                    Manchester, Kentucky 39495
+                </p>
+
+                <p class="email">info@kinbo.com</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>TOP CATEGORY</h4>
+                <ul>
+                    <li>Computer & Laptop</li>
+                    <li>SmartPhone</li>
+                    <li>Headphone</li>
+                    <li class="active">Accessories</li>
+                    <li>Camera & Photo</li>
+                    <li>TV & Homes</li>
+                    <li class="browse">Browse All Product →</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li>Shop Product</li>
+                    <li>Shopping Cart</li>
+                    <li>Wishlist</li>
+                    <li>Compare</li>
+                    <li>Track Order</li>
+                    <li>Customer Help</li>
+                    <li>About Us</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>DOWNLOAD APP</h4>
+
+                <div class="store-btn">
+                    <img src="./assets/icons/Icon=google-play 1.png">
+                    <div>
+                        <small>Get it now</small>
+                        <br>
+                        <span>Google Play</span>
+                    </div>
+                </div>
+
+                <div class="store-btn">
+                    <img src="./assets/icons/Group.png">
+                    <div>
+                        <small>Get it now</small>
+                        <br>
+                        <span>App Store</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>POPULAR TAG</h4>
+                <div class="tags">
+                    <span>Game</span>
+                    <span>iPhone</span>
+                    <span>TV</span>
+                    <span>Asus Laptops</span>
+                    <span>Macbook</span>
+                    <span>SSD</span>
+                    <span>Graphics Card</span>
+                    <span>Power Bank</span>
+                    <span>Smart TV</span>
+                    <span>Speaker</span>
+                    <span>Tablet</span>
+                    <span>Microwave</span>
+                    <span>Samsung</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            Kinbo - eCommerce Template © 2021. Design by Templatecookie
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script src="./basket.js"></script>
+
+</body>
+
+</html>
